@@ -1,0 +1,8 @@
+target/
+*.iml
+.idea/
+.vscode/
+apache-maven-3.9.9/
+jdk-17.0.11+9/
+*.zip
+mvn.cmd
